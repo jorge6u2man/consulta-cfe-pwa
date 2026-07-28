@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="104" fill="#082b4c"/>
+  <path d="M175 105h162v302H175z" fill="#fff"/>
+  <path d="M205 155h102M205 204h102M205 253h54" stroke="#12659b" stroke-width="20" stroke-linecap="round"/>
+  <path d="m285 284-51 66h42l-17 57 57-76h-42z" fill="#ed7b21"/>
+  <text x="256" y="465" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="700" font-size="48">CFE</text>
+</svg>
